@@ -1,0 +1,11 @@
+DATASET TOKEN ANALYSIS SUMMARY
+========================================
+
+Dataset folder: dataset
+Total files: 3
+Total word tokens: 25,977,898
+Total characters: 156,884,108
+Total lines: 295,890
+Total size: 150.51 MB
+Average tokens per file: 8,659,299
+Unique vocabulary: 74,971 words
